@@ -24,6 +24,16 @@
   <img src="https://img.shields.io/badge/License-Research-orange?style=flat-square" alt="Research" />
 </p>
 
+<p align="center">
+  <code>Contract Address: 9BE6Ata2ArLxYMikKzB5YkkNaEL1YgptLyyXJenTpump</code>
+</p>
+
+<p align="center">
+  <a href="https://pump.fun/coin/9BE6Ata2ArLxYMikKzB5YkkNaEL1YgptLyyXJenTpump">
+    <img src="https://img.shields.io/badge/%24TINTIN-pump.fun-000000?style=for-the-badge" alt="$TINTIN on pump.fun" />
+  </a>
+</p>
+
 ---
 
 ## Abstract
